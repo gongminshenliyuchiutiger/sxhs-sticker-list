@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>雙溪高中GeminiAI貼圖生成展示系統</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="cursor-glow"></div>
+    <div id="particles-container"></div>
+    <header class="glass-header">
+        <h1><i class="fa-solid fa-school"></i> 新北市立雙溪高級中學<br><span class="highlight-text">GeminiAI貼圖生成展示系統</span></h1>
+        <button id="batch-download-btn" class="batch-dl-btn">
+            <i class="fa-solid fa-file-zipper"></i> 批次下載全部貼圖
+        </button>
+    </header>
+
+    <main class="gallery-container" id="gallery">
+        <!-- 貼圖由JavaScript動態產生 -->
+    </main>
+
+    <footer>
+        <p>Copyright &copy; Liyuchiutiger Gongminshen</p>
+    </footer>
+
+    <!-- 左下角吉祥物 -->
+    <div id="mascot" class="mascot-container">
+        <!-- 若本機檔案不存在，可改為直接讀取外部網址 -->
+        <img src="image/LiyuChillGuy.svg" onerror="this.onerror=null; this.src='https://gongminshenliyuchiutiger.github.io/__public-useful__/image/LiyuChill.svg';" alt="吉祥物" draggable="false">
+    </div>
+
+    <!-- Lightbox 預覽 -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="預覽貼圖">
+        </div>
+    </div>
+
+    <!-- 回到頂部按鈕 -->
+    <button id="back-to-top" class="back-to-top" aria-label="回到頂部">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
